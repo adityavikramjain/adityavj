@@ -1,6 +1,116 @@
 {
     "sessions": [
         {
+            "id": "mdp-ai-business-leaders-oct26",
+            "title": "Artificial Intelligence for Business Leaders",
+            "institution": "IIM Kozhikode",
+            "program": "Open MDP",
+            "cohort": "Oct 2026",
+            "url": "presentations/mdp-ai-business-leaders-oct26.pdf",
+            "desc": "How AI assistants actually work, briefing them through interviews and examples, Deep Research and NotebookLM, responsible use and verification, and what agents and AI-enabled attacks mean for managers.",
+            "tags": ["AI", "Leadership"],
+            "featured": true
+        },
+        {
+            "id": "smp-agentic-ai-sep26",
+            "title": "Agentic AI: Designing and Scoping Your First Pilot",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Sep 2026",
+            "url": "presentations/smp-agentic-ai-sep26.pdf",
+            "desc": "What makes an agent different from a chatbot, sourcing and workflow-friction examples, the questions to ask before you delegate, and a three-question brief for scoping a first agent pilot.",
+            "tags": ["AI", "Agentic AI", "Strategy"],
+            "featured": true
+        },
+        {
+            "id": "smp-ai-research-decision-support-sep26",
+            "title": "AI for Research, Analysis, and Decision Support",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Sep 2026",
+            "url": "presentations/smp-ai-research-decision-support-sep26.pdf",
+            "desc": "Using Deep Research to test a supplier's 14% price increase, turning technical evidence into a business case, prompting AI to challenge your hypothesis, and building a working brief in NotebookLM.",
+            "tags": ["AI", "Research", "Decision Making"],
+            "featured": true
+        },
+        {
+            "id": "smp-how-ai-models-work-sep26",
+            "title": "How AI Models Work: Capabilities, Blind Spots, and Effective Prompting",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Sep 2026",
+            "url": "presentations/smp-how-ai-models-work-sep26.pdf",
+            "desc": "How language models are trained, what they know, remember and forget, how to get better results from them, and how to judge output that sounds right but may be wrong.",
+            "tags": ["AI", "Prompting"],
+            "featured": true
+        },
+        {
+            "id": "bms-language-models-aug26",
+            "title": "Computing in Natural Language: Introduction to Language Models",
+            "institution": "IIM Kozhikode",
+            "program": "BMS",
+            "cohort": "Aug 2026",
+            "url": "presentations/bms-language-models-aug26.pdf",
+            "desc": "Computing in Practice, Session 3. How LLMs are created, from pre-training to reinforcement learning, three habits for using them well, and where they are most likely to make errors.",
+            "tags": ["AI", "Computing"],
+            "featured": true
+        },
+        {
+            "id": "bms-computing-written-rules-aug26",
+            "title": "Computing as Written Rules",
+            "institution": "IIM Kozhikode",
+            "program": "BMS",
+            "cohort": "Aug 2026",
+            "url": "presentations/bms-computing-written-rules-aug26.pdf",
+            "desc": "Computing in Practice, Session 1. Why everyday rules are too ambiguous for software, with idempotency and concurrency explained through the Post Office Horizon scandal, seat booking and Knight Capital.",
+            "tags": ["Computing", "Software"],
+            "featured": true
+        },
+        {
+            "id": "smp-organizational-ai-architecture-jul26",
+            "title": "Organizational AI Architecture",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Jul 2026",
+            "url": "presentations/smp-organizational-ai-architecture-jul26.pdf",
+            "desc": "Moving from personal productivity to systemic workflow: why corporate AI pilots stall, the workflow constraint matrix, and the four infrastructure pillars behind AI that works at scale.",
+            "tags": ["AI", "Strategy"],
+            "featured": true
+        },
+        {
+            "id": "smp-ai-sovereignty-jul26",
+            "title": "AI Sovereignty: Preserving Strategic Options",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Jul 2026",
+            "url": "presentations/smp-ai-sovereignty-jul26.pdf",
+            "desc": "How much AI independence is worth paying for: the productivity and workflow layers, a five-step sovereignty ladder, and the assets that keep switching providers cheap.",
+            "tags": ["AI", "Strategy", "Governance"],
+            "featured": true
+        },
+        {
+            "id": "smp-surprising-ideas-llm-jul26",
+            "title": "Getting Surprising Ideas Out of an LLM",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Jul 2026",
+            "url": "presentations/smp-surprising-ideas-llm-jul26.pdf",
+            "desc": "Why everyone's AI gives the same ideas, and five structural prompts that widen the set: long shots, generate then diversify, rotating viewpoints, mapping the space, and borrowing from other fields.",
+            "tags": ["AI", "Prompting", "Innovation"],
+            "featured": true
+        },
+        {
+            "id": "smp-ai-research-analysis-jun26",
+            "title": "AI for Research and Analysis",
+            "institution": "IIM Kozhikode",
+            "program": "SMP",
+            "cohort": "Jun 2026",
+            "url": "presentations/smp-ai-research-analysis-jun26.pdf",
+            "desc": "NotebookLM and Gemini Deep Research in practice, from researching a sales pitch to breaking down a complex project, plus a case study on building a rigorous policy argument with Claude.",
+            "tags": ["AI", "Research"],
+            "featured": true
+        },
+        {
             "id": "epgp-pm-lecture-may26",
             "title": "The Organizational Function of a Product Manager",
             "institution": "IIM Kozhikode",
