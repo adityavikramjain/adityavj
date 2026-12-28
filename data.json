@@ -12,17 +12,6 @@
             "featured": true
         },
         {
-            "id": "smp-deploying-ai-sep26",
-            "title": "Deploying AI in Your Organization: Security, Governance and the Changing Shape of Work",
-            "institution": "IIM Kozhikode",
-            "program": "SMP",
-            "cohort": "Sep 2026",
-            "url": "presentations/smp-deploying-ai-sep26.pdf",
-            "desc": "Choosing which pilots to deploy, avoiding vendor lock-in, data custody and prompt injection, giving every agent an owner and an off-switch, and how roles change when agents join the workforce.",
-            "tags": ["AI", "Governance", "Strategy"],
-            "featured": true
-        },
-        {
             "id": "smp-agentic-ai-sep26",
             "title": "Agentic AI: Designing and Scoping Your First Pilot",
             "institution": "IIM Kozhikode",
