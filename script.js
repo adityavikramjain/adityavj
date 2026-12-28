@@ -655,7 +655,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         if (!grid || !button) return;
 
-        const visibleCards = Array.from(grid.querySelectorAll('.filterable-card:not(.hidden)'));
+        const visibleCards = Array.from(grid.querySelectorAll('.filterable-card:not(.hidden):not(.filtering-out)'));
         
         if (visibleCards.length <= INITIAL_CARDS) {
             button.classList.add('hidden');
